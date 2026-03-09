@@ -8,7 +8,7 @@ export function HeroSection() {
       {/* Background Image */}
       <div className="absolute inset-0">
         <Image
-          src="/images/hero-store.jpg"
+          src="/images/background.jpeg"
           alt="Bloomfield News convenience store interior"
           fill
           className="object-cover"

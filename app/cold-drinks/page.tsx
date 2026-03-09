@@ -11,6 +11,11 @@ export default function ColdDrinksPage() {
       />
       <section className="bg-background py-16 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-6 rounded-lg border border-secondary/50 bg-secondary/10 p-4">
+            <p className="text-sm font-medium text-secondary-foreground">
+                  You must be 18 years or older to purchase alcoholic drinks. Drinking alcohol is harmful to health.
+            </p>
+          </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {coldDrinkProducts.map((product) => (
               <ProductCard key={product.id} product={product} />
